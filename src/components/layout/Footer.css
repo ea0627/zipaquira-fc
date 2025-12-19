@@ -1,0 +1,44 @@
+.footer {
+    background-color: var(--green-secondary);
+    color: white;
+    margin-top: 3rem;
+}
+
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer__logo {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.footer__year {
+    margin-left: 0.5rem;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.footer__social a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer__social a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .footer__container {
+        flex-direction: column;
+        gap: 0.75rem;
+        text-align: center;
+    }
+}
