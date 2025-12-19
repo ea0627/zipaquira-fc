@@ -1,95 +1,57 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Card from '@/components/ui/Card';
+import Button from '@/components/ui/Button';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.js</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <section className="home">
 
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      {/* Introducción */}
+      <Card title="Bienvenido a Zipaquirá FC">
+        <p>
+          Zipaquirá Fútbol Club es un equipo con historia, constancia y visión a largo plazo
+          dentro del universo de Hattrick.org.
+        </p>
+        <p>
+          Fundado y gestionado con pasión, el club representa una forma de entender el fútbol
+          basada en el trabajo progresivo, la planificación y el respeto por el proceso.
+        </p>
+        <p>
+          Este sitio reúne la información deportiva más relevante del equipo y refleja su
+          evolución constante.
+        </p>
+      </Card>
+
+      {/* Estado del club */}
+      <Card title="Zipaquirá Fútbol Club">
+        <p><strong>División:</strong> V</p>
+        <p><strong>Posición actual:</strong> 3°</p>
+      </Card>
+
+      {/* Partidos */}
+      <div className="home__grid">
+        <Card title="Último partido">
+          <p>Zipaquirá FC 2 – 1 Rival FC</p>
+          <p>Local · 12 Sep 2025</p>
+        </Card>
+
+        <Card title="Próximo partido">
+          <p>Zipaquirá FC vs Otro FC</p>
+          <p>Visitante · 19 Sep 2025</p>
+        </Card>
+      </div>
+
+      {/* Títulos */}
+      <Card title="Títulos del club">
+        <ul className="titles">
+          <li>🏆 Liga V División — 2021</li>
+          <li>🏆 Copa Regional — 2023</li>
+        </ul>
+      </Card>
+
+      {/* CTA */}
+      <div className="home__cta">
+        <Button variant="primary">Ver todos los partidos</Button>
+      </div>
+    </section>
   );
 }

@@ -23,3 +23,37 @@ body {
   margin: 2rem auto;
   padding: 0 1rem;
 }
+
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.titles {
+  list-style: none;
+  padding-left: 0;
+}
+
+.titles li {
+  margin-bottom: 0.5rem;
+}
+
+.home__cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .home__grid {
+    grid-template-columns: 1fr;
+  }
+}
